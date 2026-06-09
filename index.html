@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – ERCS App</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f9f9f9;
+      color: #222;
+      line-height: 1.75;
+    }
+    header {
+      background: #8B0000;
+      color: #fff;
+      padding: 36px 24px 28px;
+      text-align: center;
+    }
+    header h1 { font-size: 26px; font-weight: 700; margin-bottom: 6px; }
+    header p  { font-size: 14px; opacity: 0.85; }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+    h2 {
+      color: #8B0000;
+      font-size: 17px;
+      font-weight: 700;
+      margin: 36px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #f0d0d0;
+    }
+    p  { margin-bottom: 12px; font-size: 15px; }
+    ul { margin: 8px 0 12px 22px; font-size: 15px; }
+    li { margin-bottom: 6px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0 24px;
+      font-size: 14px;
+    }
+    th {
+      background: #8B0000;
+      color: #fff;
+      padding: 10px 12px;
+      text-align: left;
+    }
+    td { padding: 9px 12px; border-bottom: 1px solid #e8e8e8; vertical-align: top; }
+    tr:nth-child(even) td { background: #fdf5f5; }
+    .badge {
+      display: inline-block;
+      background: #f0d0d0;
+      color: #8B0000;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 10px;
+      margin-left: 6px;
+    }
+    a { color: #8B0000; }
+    footer {
+      text-align: center;
+      padding: 28px 24px;
+      background: #1a0000;
+      color: rgba(255,255,255,0.6);
+      font-size: 13px;
+    }
+    footer strong { color: #fff; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Privacy Policy</h1>
+  <p>ERCS – Ethiopian Red Cross Society Member Portal &nbsp;·&nbsp; Last updated: June 9, 2026</p>
+</header>
+
+<main>
+
+  <p style="margin-top:16px;">
+    This Privacy Policy describes how <strong>DAFTech Computer</strong> ("we", "our", or "us") collects,
+    uses, and protects your personal information when you use the <strong>ERCS mobile application</strong>
+    (the "App"). By registering or using the App, you agree to the practices described here.
+  </p>
+
+  <!-- ── 1. Who this applies to ── -->
+  <h2>1. Who This Policy Applies To</h2>
+  <p>The App serves three types of users, each with a different registration flow:</p>
+  <ul>
+    <li><strong>Members</strong> – Individuals registering for an Ethiopian Red Cross Society membership.</li>
+    <li><strong>Volunteers</strong> – Individuals registering to volunteer with ERCS programs.</li>
+    <li><strong>Organizations</strong> – NGOs, corporations, government bodies, and other institutions partnering with ERCS.</li>
+  </ul>
+
+  <!-- ── 2. Data we collect ── -->
+  <h2>2. Information We Collect</h2>
+
+  <p><strong>2.1 Personal Identity Data</strong></p>
+  <ul>
+    <li>First name, father's name, grandfather's name</li>
+    <li>Gender</li>
+    <li>National ID number <span class="badge">optional</span></li>
+  </ul>
+
+  <p><strong>2.2 Contact Data</strong></p>
+  <ul>
+    <li>Email address</li>
+    <li>Phone number (with country dial code)</li>
+  </ul>
+
+  <p><strong>2.3 Administrative Location</strong></p>
+  <p>We collect your selected <strong>region, zone, and woreda</strong> (district) within Ethiopia's administrative hierarchy, or your country and international address if you are a non-Ethiopian volunteer.
+  <em>We do not collect GPS coordinates or real-time location.</em></p>
+
+  <p><strong>2.4 Membership &amp; Volunteer Data</strong></p>
+  <ul>
+    <li>Membership type and plan (Individual, Corporate, etc.)</li>
+    <li>Volunteer engagement areas (e.g. First Aid, Ambulance Service, Emergency Response)</li>
+    <li>Key skills and primary interests <span class="badge">optional</span></li>
+    <li>Biography / personal bio <span class="badge">optional</span></li>
+  </ul>
+
+  <p><strong>2.5 Organization Data</strong></p>
+  <ul>
+    <li>Organization name and type (NGO, Government, Healthcare, Educational, etc.)</li>
+    <li>Contact person's full name, email, and phone number</li>
+    <li>Organization description <span class="badge">optional</span></li>
+  </ul>
+
+  <p><strong>2.6 Profile Photo</strong></p>
+  <p>If you choose to upload a photo, it is compressed (JPEG, max 1200×1200 px) and stored on our secure server. Uploading a photo is optional.</p>
+
+  <p><strong>2.7 Payment &amp; Donation Data</strong></p>
+  <ul>
+    <li>Donation amount, purpose, and selected payment method</li>
+    <li>Membership fee payment records</li>
+    <li>Transaction reference IDs returned by payment gateways</li>
+  </ul>
+  <p>We <strong>do not</strong> store card numbers, bank account numbers, or raw payment credentials. All sensitive payment processing is handled by our third-party payment partners (see Section 5).</p>
+
+  <p><strong>2.8 Authentication Tokens</strong></p>
+  <p>When you log in, we store a JWT authentication token on your device using platform-native encrypted storage (Android Keystore / iOS Keychain). This token is used to authenticate your requests to our servers and is never shared with third parties.</p>
+
+  <p><strong>2.9 App Usage &amp; Notification Data</strong></p>
+  <ul>
+    <li>IDs of notifications you have already seen (stored locally to prevent duplicates)</li>
+    <li>Your selected app language (Amharic or English)</li>
+    <li>Network connectivity status (online/offline) — used locally only</li>
+  </ul>
+  <p>We do not collect analytics, crash reports, device identifiers (IMEI, advertising ID), or any behavioral tracking data.</p>
+
+  <!-- ── 3. How we use your data ── -->
+  <h2>3. How We Use Your Information</h2>
+  <ul>
+    <li>Create and manage your ERCS membership or volunteer account.</li>
+    <li>Process membership fee payments and charitable donations.</li>
+    <li>Issue and display your ERCS digital membership card and QR code.</li>
+    <li>Verify your membership when your ID is scanned by ERCS officials.</li>
+    <li>Send in-app notifications about your registration status, payment confirmations, and ERCS news.</li>
+    <li>Display news, programs, and emergency updates from ERCS.</li>
+    <li>Allow you to view and update your own profile information.</li>
+    <li>Support offline access by caching your profile data securely on-device.</li>
+  </ul>
+
+  <!-- ── 4. Data storage & security ── -->
+  <h2>4. Data Storage &amp; Security</h2>
+
+  <table>
+    <tr>
+      <th>Data Type</th>
+      <th>Where Stored</th>
+      <th>Encrypted?</th>
+    </tr>
+    <tr>
+      <td>Auth token, user ID, role</td>
+      <td>On-device (Android Keystore / iOS Keychain)</td>
+      <td>Yes — platform-native encryption</td>
+    </tr>
+    <tr>
+      <td>Full profile cache</td>
+      <td>On-device encrypted storage</td>
+      <td>Yes — platform-native encryption</td>
+    </tr>
+    <tr>
+      <td>Seen notification IDs, language</td>
+      <td>On-device SharedPreferences</td>
+      <td>No — non-sensitive preference data only</td>
+    </tr>
+    <tr>
+      <td>All personal profile data</td>
+      <td>ERCS backend server</td>
+      <td>Yes — TLS in transit, encrypted at rest</td>
+    </tr>
+    <tr>
+      <td>Profile photos</td>
+      <td>ERCS object storage (MinIO)</td>
+      <td>TLS in transit</td>
+    </tr>
+    <tr>
+      <td>Donation records</td>
+      <td>ERCS backend server</td>
+      <td>Yes — TLS in transit, encrypted at rest</td>
+    </tr>
+  </table>
+
+  <p>All communication between the App and our servers uses HTTPS/TLS encryption. Passwords are hashed before storage and never stored in plain text.</p>
+
+  <!-- ── 5. Third-party services ── -->
+  <h2>5. Third-Party Services</h2>
+
+  <p>The App integrates the following third-party payment services. When you initiate a payment, relevant transaction information is shared with the provider handling your transaction:</p>
+
+  <table>
+    <tr>
+      <th>Service</th>
+      <th>Purpose</th>
+      <th>Data Shared</th>
+    </tr>
+    <tr>
+      <td><strong>Chapa</strong></td>
+      <td>Payment gateway for donations and membership fees</td>
+      <td>Amount, email, first and last name, transaction reference</td>
+    </tr>
+    <tr>
+      <td><strong>ArifPay</strong></td>
+      <td>Mobile money payments (TELEBIRR, CBEBirr, MPESA, EBIRR, AWASH BIRR)</td>
+      <td>Amount, description, email, phone number</td>
+    </tr>
+    <tr>
+      <td><strong>ETHSWITCH</strong></td>
+      <td>Ethiopian interbank payment network</td>
+      <td>Amount and transaction reference (processed server-side)</td>
+    </tr>
+  </table>
+
+  <p>Each provider is governed by their own privacy policy. We recommend reviewing their policies before making a payment. Our server holds the API secret keys; they are never exposed to the App.</p>
+
+  <!-- ── 6. Permissions ── -->
+  <h2>6. App Permissions</h2>
+  <ul>
+    <li><strong>Internet</strong> — required to connect to ERCS servers.</li>
+    <li><strong>Post Notifications</strong> — to send you updates about your membership and ERCS news (Android 13+, requires your consent).</li>
+    <li><strong>Receive Boot Completed</strong> — to restart the background notification checker after your device reboots.</li>
+    <li><strong>Camera / Photo Library</strong> — only accessed if you choose to upload a profile photo. Not accessed otherwise.</li>
+  </ul>
+  <p>We do <strong>not</strong> request location, contacts, microphone, or any other permissions.</p>
+
+  <!-- ── 7. Data sharing ── -->
+  <h2>7. Who We Share Data With</h2>
+  <ul>
+    <li><strong>Ethiopian Red Cross Society (ERCS)</strong> — your registration and membership data is shared with ERCS to process your membership application, issue your ERCS ID, and manage volunteer assignments.</li>
+    <li><strong>Payment processors</strong> — limited transaction data as described in Section 5.</li>
+    <li><strong>Legal authorities</strong> — we may disclose information if required by Ethiopian law or to protect the safety of users.</li>
+  </ul>
+  <p>We <strong>do not</strong> sell, rent, or trade your personal data to any third party for commercial purposes.</p>
+
+  <!-- ── 8. Data retention ── -->
+  <h2>8. Data Retention</h2>
+  <p>We retain your account and membership data for as long as your account is active, plus any period required by applicable law. If you request account deletion, we will remove your personal data from our systems within 30 days, except where retention is required by law.</p>
+
+  <!-- ── 9. Your rights ── -->
+  <h2>9. Your Rights</h2>
+  <p>You have the right to:</p>
+  <ul>
+    <li><strong>Access</strong> — request a copy of the personal data we hold about you.</li>
+    <li><strong>Correction</strong> — update your profile directly in the App at any time, or contact us for corrections we cannot process in-app.</li>
+    <li><strong>Deletion</strong> — request deletion of your account and associated personal data.</li>
+    <li><strong>Portability</strong> — request your data in a common machine-readable format.</li>
+  </ul>
+  <p>To exercise any of these rights, contact us at <a href="mailto:mattathiasabraham@gmail.com">mattathiasabraham@gmail.com</a>. We will respond within 30 days.</p>
+
+  <!-- ── 10. Children ── -->
+  <h2>10. Children's Privacy</h2>
+  <p>The App is not directed at children under the age of 13. We do not knowingly collect personal data from children. If we become aware that a child under 13 has registered, we will delete their account promptly.</p>
+
+  <!-- ── 11. Changes ── -->
+  <h2>11. Changes to This Policy</h2>
+  <p>We may update this Privacy Policy from time to time. Material changes will be announced through an in-app notification. The date at the top of this page reflects the most recent revision. Continued use of the App after changes take effect constitutes acceptance of the updated policy.</p>
+
+  <!-- ── 12. Contact ── -->
+  <h2>12. Contact Us</h2>
+  <p>If you have questions, concerns, or requests regarding this Privacy Policy, please contact:</p>
+  <p>
+    <strong>DAFTech Computer</strong><br/>
+    Developer of the ERCS Member Portal App<br/>
+    Email: <a href="mailto:mattathiasabraham@gmail.com">mattathiasabraham@gmail.com</a>
+  </p>
+
+</main>
+
+<footer>
+  <strong>ERCS – Ethiopian Red Cross Society Member Portal</strong><br/>
+  Developed by DAFTech Computer &nbsp;·&nbsp; © 2026 All rights reserved.
+</footer>
+
+</body>
+</html>
